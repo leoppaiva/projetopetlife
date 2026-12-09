@@ -1,0 +1,94 @@
+/* =========================================
+   ESTILOS DA PÁGINA INICIAL (Inicio.jsx)
+   ========================================= */
+.hero {
+  padding: 64px 0 48px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  background: var(--creme);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.hero-stat i {
+  color: var(--azul-principal);
+}
+
+.hero-text h1 {
+  font-size: 3.2rem;
+  line-height: 1.15;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: var(--azul-principal);
+}
+
+.hero-text p {
+  font-size: 1.12rem;
+  color: #3D6085;
+  margin-bottom: 32px;
+  max-width: 480px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hero-image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ECECEC;
+  border-radius: 36px;
+  overflow: hidden;
+  box-shadow: var(--sombra-suave);
+  border: 6px solid var(--branco);
+}
+
+.hero-img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  object-position: center bottom;
+  display: block;
+}
+
+.hero-img.img-fallback {
+  border-radius: 0;
+  height: 390px;
+  font-size: 4.5rem;
+}
+
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-text h1 {
+    font-size: 2.4rem;
+  }
+  .hero-img,
+  .hero-img.img-fallback {
+    height: 280px;
+  }
+}

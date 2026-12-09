@@ -1,0 +1,32 @@
+/* =========================================
+   ESTILOS DA PÁGINA DE ANIMAIS (Animais.jsx)
+   ========================================= */
+.lista-pets {
+  padding-top: 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+  background: var(--branco);
+  padding: 16px 22px;
+  border-radius: 22px;
+  box-shadow: var(--sombra-suave);
+  margin-bottom: 20px;
+}
+
+.toolbar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.resultado-info {
+  font-weight: 700;
+  color: #4A6B8C;
+  margin-bottom: 18px;
+}
